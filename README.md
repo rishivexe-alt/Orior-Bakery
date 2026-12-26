@@ -1,5 +1,7 @@
 # Orior Bakery
 
+**Live: https://rishivexe-alt.github.io/Orior-Bakery/**
+
 An interactive walk through a fictional Paris bakery. It opens on a dollhouse view with the roof off, then walks you in through the front door to the counter, window seat, dough room and ovens.
 
 One HTML file: inline CSS and JavaScript, WebGL 1, no framework and no build step.
